@@ -1,0 +1,23 @@
+{
+  "name": "random-nicknames",
+  "version": "0.0.1",
+  "description": "Generate random nicknames in adjective_noun_number format.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "nickname",
+    "username",
+    "generator",
+    "random",
+    "nickname-generator"
+  ],
+  "author": "Farhan Sadik",
+  "license": "MIT"
+}
